@@ -1,0 +1,12 @@
+[submodule "skills/FinanceToolkit"]
+	path = skills/FinanceToolkit
+	url = https://github.com/JerBouma/FinanceToolkit.git
+[submodule "skills/claude"]
+	path = skills/claude
+	url = https://github.com/lyndonkl/claude.git
+[submodule "skills/claude-skills"]
+	path = skills/claude-skills
+	url = https://github.com/alirezarezvani/claude-skills.git
+[submodule "skills/nutrient-agent-skill"]
+	path = skills/nutrient-agent-skill
+	url = https://github.com/PSPDFKit-labs/nutrient-agent-skill.git
